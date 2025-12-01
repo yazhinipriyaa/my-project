@@ -1,0 +1,176 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.loginbox {
+  text-align: center;
+}
+
+.enter {
+  width: 300px;         
+  padding: 10px;          
+  height: 40px;
+  box-sizing: border-box;
+  font-size: 16px;
+  margin-bottom: 10px;
+  margin-top: 20px;
+  text-align: left;
+  margin-right: 200px;
+  border-radius: 5px;
+ 
+}
+
+.password-wrapper {
+  position: relative;
+  width: 300px;           
+  margin: 0 auto 10px auto;
+  text-align: left;
+  margin-right: 205px;
+  border-radius: 5px;
+  border-color:black;
+  
+}
+.or {
+  text-align: center;
+  border-bottom: 1px solid grey;
+  line-height: 0.1em;
+  margin-top: 20px ;
+  margin-bottom: 20px;
+  margin-right: 200px;
+  margin-left: 20px;
+}
+
+.or span {
+  background: white;   
+  padding: 0 10px;       
+  color: grey;
+}
+
+
+
+.password-wrapper input {
+  width: 100%;
+  padding-right: 60px;   
+  height: 40px;           
+  box-sizing: border-box;
+}
+
+.show-btn {
+  position: absolute;
+  right: 10px;
+  top: 60%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #0A66C2;
+  font-weight: bold;
+  font-size: 14px;
+}
+.divider {
+    text-align: center;
+    border-bottom: 1px solid black;   
+    line-height: 0.1em;             
+    margin: 20px 0;
+}
+
+.login-btn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 50px;
+  width: 300px;
+  margin-right: 200px;
+  background-color: #0A66C2;
+  color: white;
+  border: none;
+}
+.custom {
+
+    margin: 0 0 5px 0; 
+    padding: 0;
+    color: #A52A2A;
+    text-indent: 0;
+    font-size: 40px;
+    text-align: left;
+}
+
+.text{
+  padding: 0%;
+  margin: 0%;
+}
+.pass{
+  margin-right: 360px;
+  color: #0A66C2;
+  font-weight: bold;
+
+}
+.link{
+  
+ 
+  padding-right: 40px;    
+  font-size: 32px;
+  color: #0A66C2;
+  margin-right: 380px;
+
+
+  background-image: url("https://tse1.mm.bing.net/th/id/OIP.NN_29U5mI6l_KAfhsxQksgHaHa?pid=Api&P=0&h=180");
+  background-position: right center;
+  background-repeat: no-repeat;
+  
+  background-size: 40px 40px;
+  margin-bottom: 60px;
+  
+}
+.first{
+  color: black;
+  text-align: left;
+  margin-right: 120px;
+}
+.second{
+  color: #0A66C2;
+ 
+}
+.third{
+  color: #0A66C2;
+  text-align: left;
+  margin-right: 100px;
+  
+ 
+}
+.four{
+  color:black;
+   margin-right: 100px;
+ 
+ 
+  
+
+}
+.five{
+  color:#0A66C2;
+   margin-right: 100px;
+  
+
+
+  
+}
+.first,.second{
+  display: inline;
+ 
+  font-size: 10px;
+
+}
+.para p{
+  display: inline;      
+    
+  font-size: 10px;
+  margin: 0 10px 5px 0; 
+  padding: 0;
+  text-align: left;
+ 
+}
+
